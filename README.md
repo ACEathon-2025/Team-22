@@ -29,11 +29,11 @@
 - User Management: Firebase Auth for secure, role-based access
 
 ## Technology Stack
-- React.js, TailwindCSS
+- React.js
 
 - Firebase (Cloud Functions, Firestore, Auth, Cloud Messaging)
 
-- Google Maps API
+  
 
 ## Usage and Demo Flow
 - User signs up or logs in as a vendor, farmer, or collector.
